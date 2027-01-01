@@ -1,6 +1,6 @@
 module github.com/katsuharu/household-account-book
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/go-sql-driver/mysql v1.6.0
@@ -25,6 +25,6 @@ require (
 	golang.org/x/crypto v0.6.0 // indirect
 	golang.org/x/net v0.7.0 // indirect
 	golang.org/x/sys v0.5.0 // indirect
-	golang.org/x/text v0.7.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
